@@ -29,7 +29,7 @@ De asemenea, requirements include acum si bibliotecile recombee-api-client si pa
 
 === Lab 6 ===
 
-Item_id urile au fost adaugate prin update_csv.py la datasetul local astfel incat sa faca match cu datele din Recombee. 
+Item_id-urile au fost adaugate prin update_csv.py la datasetul local astfel incat sa faca match cu datele din Recombee. 
 
 Au fost generate pentru cei 41 de useri disponibili (40 generati prin + demo user) un total de 1156 de interactiuni. 
 
